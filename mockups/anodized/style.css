@@ -125,23 +125,24 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .hero .lede { color: var(--ink-2); max-width: 34rem; margin: 0 0 2rem; font-size: 1.0625rem; text-wrap: pretty; }
 .hero .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 .view { display: grid; grid-template-rows: 1fr auto auto; }
-.rocker-fig { margin: 0; position: relative; padding: clamp(1rem, 2.5vw, 2rem) clamp(1rem, 2.5vw, 2rem) .5rem; }
+.rocker-fig { margin: 0; position: relative; display: flex; align-items: center; padding: clamp(1rem, 2.5vw, 2rem) clamp(1rem, 2.5vw, 2rem) .5rem; }
 .rocker { width: 100%; height: auto; display: block; overflow: visible; }
-.rocker-fig .inset-wrap { position: absolute; top: clamp(1rem, 2.5vw, 2rem); right: clamp(1rem, 2.5vw, 2rem); width: 31%; }
+.rocker-fig .inset-wrap { position: absolute; top: clamp(1rem, 2.5vw, 2rem); left: clamp(1rem, 2.5vw, 2rem); width: 26%; }
 .rocker-fig .inset { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 60%; border: 2px solid var(--line); box-shadow: 6px 6px 0 var(--red); background: var(--fig-bg); }
 .rocker-fig .inset-tag { display: inline-block; margin-top: .7rem; font: 700 .6875rem/1.2 var(--mono); background: var(--sheet); padding: .25rem .4rem; border: 1px solid var(--line); }
 .view-label { font: 700 .8125rem/1.3 var(--mono); padding: .75rem clamp(1.25rem, 3vw, 2.5rem) 1rem; margin: 0; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .view-label span:last-child { font-weight: 400; color: var(--ink-2); }
 
 /* Rocker linework (hero + toolpath) */
-.rocker .body { fill: url(#anod-red); stroke: var(--ink); stroke-width: 2; }
-.rocker .pocket { fill: var(--hole); stroke: var(--ink); stroke-width: 1.5; }
-.rocker .ring { fill: var(--steel); stroke: var(--ink); stroke-width: 1.2; }
-.rocker .bore { fill: var(--hole); stroke: var(--ink); stroke-width: 1.5; }
-.rocker .cl { stroke: var(--ink-2); stroke-width: .8; stroke-dasharray: 14 4 2 4; fill: none; }
-.rocker .dim line, .rocker .dim path:not(.arrow) { stroke: var(--ink); stroke-width: 1; fill: none; }
+.rocker .body { fill: url(#anod-red); stroke: var(--ink); stroke-width: 3; }
+.rocker .pocket { fill: var(--hole); stroke: var(--ink); stroke-width: 2.4; }
+.rocker .ring { fill: var(--steel); stroke: var(--ink); stroke-width: 2; }
+.rocker .csk { fill: color-mix(in srgb, var(--red) 70%, #000); stroke: var(--ink); stroke-width: 1.6; }
+.rocker .bore { fill: var(--hole); stroke: var(--ink); stroke-width: 2.4; }
+.rocker .cl { stroke: var(--ink-2); stroke-width: 1.3; stroke-dasharray: 24 6 4 6; fill: none; }
+.rocker .dim line, .rocker .dim path:not(.arrow) { stroke: var(--ink); stroke-width: 1.6; fill: none; }
 .rocker .arrow { fill: var(--ink); }
-.rocker text { font: 400 15px var(--mono); fill: var(--ink); }
+.rocker text { font: 400 26px var(--sans); fill: var(--ink); }
 .rocker .theta-t { font-weight: 700; fill: #fff; }
 .rocker .balloon { fill: var(--sheet); stroke: var(--ink); stroke-width: 1.4; }
 .rocker .balloon-t { font-weight: 700; }
@@ -153,11 +154,11 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .js.is-loaded .rocker .draw { stroke-dashoffset: 0; }
 .js .rocker .body { fill-opacity: 0; transition: stroke-dashoffset 1.4s var(--ease), fill-opacity 1s ease 1.5s; }
 .js.is-loaded .rocker .body { fill-opacity: 1; }
-.js .rocker .ring, .js .rocker .bore, .js .rocker .pocket { fill-opacity: 0; transition: stroke-dashoffset 1s var(--ease) var(--d, .4s), fill-opacity .8s ease 1.7s; }
-.js.is-loaded .rocker .ring, .js.is-loaded .rocker .bore, .js.is-loaded .rocker .pocket { fill-opacity: 1; }
+.js .rocker .ring, .js .rocker .bore, .js .rocker .pocket, .js .rocker .csk { fill-opacity: 0; transition: stroke-dashoffset 1s var(--ease) var(--d, .4s), fill-opacity .8s ease 1.7s; }
+.js.is-loaded .rocker .ring, .js.is-loaded .rocker .bore, .js.is-loaded .rocker .pocket, .js.is-loaded .rocker .csk { fill-opacity: 1; }
 .js .rocker .fade { opacity: 0; transition: opacity .7s ease var(--d, 1.6s); }
 .js.is-loaded .rocker .fade { opacity: 1; }
-.js .rocker-fig .inset, .js .rocker-fig .inset-tag { opacity: 0; transform: translate(14px, -14px); transition: opacity .8s ease 2s, transform 1s var(--ease) 2s; }
+.js .rocker-fig .inset, .js .rocker-fig .inset-tag { opacity: 0; transform: translate(-14px, -14px); transition: opacity .8s ease 2s, transform 1s var(--ease) 2s; }
 .js.is-loaded .rocker-fig .inset, .js.is-loaded .rocker-fig .inset-tag { opacity: 1; transform: none; }
 
 /* Title block */
@@ -186,15 +187,15 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
 .proc-fig .stick { position: sticky; top: 4rem; padding: clamp(1rem, 2.5vw, 2rem); }
 .tp-fig { margin: 0; }
 .tp-fig svg { width: 100%; height: auto; display: block; overflow: visible; }
-.tp-fig .stock { fill: none; stroke: var(--ink-2); stroke-width: 1; stroke-dasharray: 6 5; }
-.tp-fig .outline { fill: none; stroke: var(--ink); stroke-width: 1.4; }
-.tp-fig .tp { fill: none; stroke: var(--ct); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-.tp-fig .tp.pk { stroke-width: 2.4; }
-.tp-fig .ghost { fill: none; stroke: var(--ct); stroke-width: 1; opacity: .22; stroke-dasharray: 3 5; }
+.tp-fig .stock { fill: none; stroke: var(--ink-2); stroke-width: 1.6; stroke-dasharray: 10 8; }
+.tp-fig .outline { fill: none; stroke: var(--ink); stroke-width: 2; }
+.tp-fig .tp { fill: none; stroke: var(--ct); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.tp-fig .tp.pk { stroke-width: 3.4; }
+.tp-fig .ghost { fill: none; stroke: var(--ct); stroke-width: 1.6; opacity: .25; stroke-dasharray: 5 7; }
 .tp-fig .tool { display: none; }
 .js .tp-fig .tool { display: inline; }
-.tp-fig .tool circle { fill: var(--c); fill-opacity: .25; stroke: var(--ct); stroke-width: 2; }
-.tp-fig .tool path { stroke: var(--ct); stroke-width: 1.4; }
+.tp-fig .tool circle { fill: var(--c); fill-opacity: .25; stroke: var(--ct); stroke-width: 3; }
+.tp-fig .tool path { stroke: var(--ct); stroke-width: 2; }
 .tp-fig figcaption { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font: 400 .75rem/1.4 var(--mono); color: var(--ink-2); border-top: 1px solid var(--thin); padding-top: .6rem; margin-top: .5rem; }
 .tp-fig [data-phase] { color: var(--ct); font-weight: 700; }
 .steps { list-style: none; margin: 0; padding: 0; }
@@ -359,7 +360,8 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; transition-delay: 0s !important; }
   .js [data-reveal] { opacity: 1; transform: none; }
   .js .rocker .draw, .js .mark path { stroke-dashoffset: 0; }
-  .js .rocker .fade, .js .rocker-fig .inset, .js .rocker-fig .inset-tag { opacity: 1; transform: none; }
+  .js .rocker .fade { opacity: 1; }
+  .js .rocker-fig .inset, .js .rocker-fig .inset-tag { opacity: 1; transform: none; }
   .js .rocker .body, .js .rocker .ring, .js .rocker .bore, .js .rocker .pocket { fill-opacity: 1; }
   .card:hover, .card:hover .dg, .card:hover .plate .inset { transform: none; }
   .plate::after { display: none; }
@@ -409,7 +411,7 @@ a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px
   .figs.two, .figs.three { grid-template-columns: 1fr; }
   .fig { border-left: 0; border-top: 1px solid #15181b; }
   .fig:first-child { border-top: 0; }
-  .rocker-fig .inset-wrap { width: 34%; }
+  .rocker-fig .inset-wrap { width: 25%; }
   .rocker-fig .inset-tag { display: none; }
   .plate { aspect-ratio: 16 / 9; }
   .title-block, .title-block tbody { display: block; }

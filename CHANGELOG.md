@@ -5,6 +5,7 @@ All notable changes to this site are recorded here. Format: [Keep a Changelog](h
 ## [Unreleased]
 
 ### Changed
+- `mockups/anodized/`: the hero rocker and the toolpath now use the real outline, pockets, bores and dimensions (4.21 in, 2.07 in, Ø0.70, Ø0.40) of the rocker drawing SUSP-FP2. The FSAE case study shows sheets 2 and 3 of the ten-sheet drawing package as FIG 4.1 and 4.2.
 - `mockups/assets/mockup.js`: the page-load animation now waits two frames so its transitions actually run.
 - `PRODUCT.md` and `docs/information-architecture.md`: Gate 1 approved; facts updated from the current résumé (dates, NAU Digital Media Coordinator role, Eagle Scout project); NAU web and Eagle Scout get their own case-study pages.
 

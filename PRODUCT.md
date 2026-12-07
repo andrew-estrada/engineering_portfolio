@@ -47,6 +47,7 @@ Andrew designs parts **and** makes them, and supports production builds (CNC, fi
 
 ## Evidence on Hand
 
+- FSAE front pushrod drawing package (Andrew's December 2026 upload, ten SolidWorks sheets SUSP-FP1 to FP9; PDF not committed). Facts from it: rocker SUSP-FP2 in 6061-T6, 4.21 in long, 0.40 in thick, Ø0.70 and Ø0.40 bores counterbored for bearings, countersunk Ø0.27 centre hole, three lightening pockets; pushrod inserts in 1020 steel with 1/4-28 right- and left-hand threads. Sheets 2 and 3 are exported to `mockups/assets/img/fsae-rocker-{assembly,part}-drawing.webp`.
 - Text: `index.html`, `About-Me.html`, `Engineering-Projects/{FSAE,Student-Launch,Parker-Meggitt,AccuGlass}.html`.
 - Résumé: `files/AndrewEstradasResumewebsite.pdf` (+ phone and legacy variants), `images/resume.jpg`.
 - Photos and figures: `images/` (FSAE rocker geometry before/after, ANSYS stress, factor of safety and life plots, machining photos, rocket photos, internship photos, portrait `portraitedit.jpg`). Several are stock images (fire-extinguisher bottles, CNC stock photo, speech-bubble vector) and must be labelled or replaced, never passed off as his work.
