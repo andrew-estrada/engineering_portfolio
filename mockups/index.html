@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio redesign · three directions</title>
+<style>
+  @font-face { font-family: "Archivo"; src: url("assets/fonts/archivo-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+  :root { --ink: #16181a; --ink-2: #555b61; --rule: #d9dcdf; color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 400 1rem/1.6 "Archivo", system-ui, sans-serif; color: var(--ink); background: #f3f4f5; }
+  main { width: min(100% - 2.5rem, 1180px); margin: 0 auto; padding: clamp(2rem, 6vw, 4.5rem) 0 4rem; }
+  h1 { font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.02; letter-spacing: -.035em; margin: 0 0 1rem; font-weight: 650; }
+  .intro { color: var(--ink-2); max-width: 44rem; margin: 0 0 2.5rem; font-size: 1.0625rem; }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+  .opt { background: #fff; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; transition: transform .3s cubic-bezier(.16,1,.3,1), box-shadow .3s; }
+  .opt:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -22px rgb(0 0 0 / .35); }
+  .swatch { height: 9rem; display: grid; place-items: center; font-size: 1.6rem; letter-spacing: -.02em; font-weight: 700; }
+  .s1 { background: #fff; color: #121212; border-bottom: 1px solid var(--rule); }
+  .s1 span { color: #0f6b3e; }
+  .s2 { background: #141517; color: #e9eaeb; font-family: system-ui; text-transform: uppercase; letter-spacing: .04em; }
+  .s2 span { color: #e2483d; }
+  .s3 { background: #fdfdfc linear-gradient(rgb(22 24 26 / .06) 1px, transparent 1px) 0 0 / 18px 18px, #fdfdfc linear-gradient(90deg, rgb(22 24 26 / .06) 1px, transparent 1px) 0 0 / 18px 18px; color: #16181a; border-bottom: 1px solid #16181a; }
+  .s3 span { color: #c8231f; }
+  .body { padding: 1.25rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .6rem; flex: 1; }
+  h2 { margin: 0; font-size: 1.35rem; letter-spacing: -.02em; font-weight: 650; }
+  p { margin: 0; color: var(--ink-2); font-size: .975rem; }
+  .why { font-size: .9rem; }
+  .links { display: flex; gap: .6rem; margin-top: auto; padding-top: .8rem; flex-wrap: wrap; }
+  .links a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .6rem 1rem; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: .9375rem; border: 1px solid var(--ink); }
+  .links a:first-child { background: var(--ink); color: #fff; }
+  .links a:hover { background: #0f6b3e; border-color: #0f6b3e; color: #fff; }
+  .notes { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: .9375rem; max-width: 52rem; }
+  .notes li { margin-bottom: .35rem; }
+  :focus-visible { outline: 2px solid #0f6b3e; outline-offset: 3px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { .opt { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Three directions for your portfolio</h1>
+  <p class="intro">Same structure and content in each; only the look changes. Open the home page and the FSAE case study for each, on your phone and on a computer, then tell me which one to build (or what to mix).</p>
+  <div class="grid">
+    <article class="opt">
+      <div class="swatch s1" aria-hidden="true">Andrew<span>.</span></div>
+      <div class="body">
+        <h2>1 · Catalog</h2>
+        <p>Clean, light and precise, like a well-made parts catalog: white space, hairline rules, spec tables, one green accent.</p>
+        <p class="why">Safest for recruiters, quickest to scan. Your pick from the options.</p>
+        <div class="links"><a href="catalog/index.html">Home page</a><a href="catalog/project.html">Case study</a></div>
+      </div>
+    </article>
+    <article class="opt">
+      <div class="swatch s2" aria-hidden="true">Andrew<span>.</span></div>
+      <div class="body">
+        <h2>2 · Machined</h2>
+        <p>Dark and bold, like black-anodized aluminium: big condensed type, full-bleed photos of your parts, red anodize accent.</p>
+        <p class="why">Most dramatic; leans on your machining photos. Darker theme.</p>
+        <div class="links"><a href="machined/index.html">Home page</a><a href="machined/project.html">Case study</a></div>
+      </div>
+    </article>
+    <article class="opt">
+      <div class="swatch s3" aria-hidden="true">Andrew<span>.</span></div>
+      <div class="body">
+        <h2>3 · Drawing</h2>
+        <p>The site is an engineering drawing sheet: border zones, a title block with your details, dimension lines, red-pen markup.</p>
+        <p class="why">Most distinctive to engineers; uses your real SolidWorks drawing.</p>
+        <div class="links"><a href="drawing/index.html">Home page</a><a href="drawing/project.html">Case study</a></div>
+      </div>
+    </article>
+  </div>
+  <ul class="notes">
+    <li>Only the FSAE case study is built; other project links are placeholders in the mockups.</li>
+    <li>Parker Meggitt uses a labelled stock photo; NAU web and Eagle Scout show "Photo to come" until you send pictures.</li>
+    <li>No numbers were invented. Spots for measured results are marked.</li>
+    <li>Animations: gentle fade-ins as you scroll, a reveal on the first image or heading, hover lifts on cards. They switch off if your device has "reduce motion" on.</li>
+  </ul>
+</main>
+</body>
+</html>

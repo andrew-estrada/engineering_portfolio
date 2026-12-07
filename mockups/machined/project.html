@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141517">
+<title>FSAE front pushrod suspension · Andrew Estrada</title>
+<meta name="description" content="Case study: designing, simulating and machining the front pushrod suspension rocker for NAU's first Formula SAE car.">
+<link rel="stylesheet" href="style.css">
+<script src="../assets/mockup.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Andrew Estrada, home"><span class="full">Andrew Estrada</span><span class="short">A<span class="dot">.</span>Estrada</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#work" aria-current="page">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="../../files/AndrewEstradasResumewebsite.pdf">Résumé</a>
+      <a class="btn" href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <header class="cs-hero">
+    <div class="hero-img"><img src="../assets/img/fsae-car-nose.webp" width="1600" height="1200" alt="Front of the NAU Formula SAE car with the pushrod rockers mounted on the chassis" fetchpriority="high"></div>
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html#work">Work</a> / Formula SAE</p>
+      <h1>Front pushrod suspension</h1>
+      <p class="lede" data-reveal style="--i:2">NAU's first Formula SAE car. I led the front suspension on a team I helped found, and took the rocker from geometry to a finished part I machined myself.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <dl class="summary" data-stagger>
+      <div><dt>Role</dt><dd>Front suspension lead, test engineer</dd></div>
+      <div><dt>Team</dt><dd>NAU Formula SAE, co-founder</dd></div>
+      <div><dt>Dates</dt><dd>Apr 2023 – May 2024</dd></div>
+      <div><dt>Tools</dt><dd>SolidWorks, Lotus Shark, MATLAB, ANSYS, Mastercam</dd></div>
+      <div><dt>Outcome</dt><dd>Met all tolerances; on the car</dd></div>
+    </dl>
+
+    <div class="cs-body">
+      <section class="chapter" aria-labelledby="c1">
+        <p class="label">Problem &amp; goals</p>
+        <div>
+          <h2 id="c1" data-reveal>A cost-effective pushrod front end for a first car</h2>
+          <p data-reveal>Formula SAE is a student competition to design, build, test and race a small open-wheel car. As a sophomore I co-founded NAU's team so we could build one for our senior capstone. I owned the front suspension.</p>
+          <ol class="goals" data-stagger>
+            <li class="plate"><span>G1</span>Easy to manufacture</li>
+            <li class="plate"><span>G2</span>Linear motion ratio</li>
+            <li class="plate"><span>G3</span>≥ 50 mm wheel travel</li>
+            <li class="plate"><span>G4</span>Lightweight</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="chapter" aria-labelledby="c2">
+        <p class="label">Op 10 · Geometry</p>
+        <div>
+          <h2 id="c2" data-reveal>Making the motion ratio linear</h2>
+          <p data-reveal>A linear motion ratio gives a first car a predictable response and an easy-to-tune damper, so the rocker's arm lengths and angle carry the design. I iterated in Lotus Suspension Shark until the ratio ran linear.</p>
+          <div class="figs three" data-stagger>
+            <figure class="fig light"><div class="frame" style="aspect-ratio:4/3"><img src="../assets/img/fsae-rocker-geometry.webp" alt="Rocker simplified as a triangle with arm lengths L1, L2 and angle theta" loading="lazy"></div><figcaption>L1, L2 and θ</figcaption></figure>
+            <figure class="fig light"><div class="frame" style="aspect-ratio:4/3"><img src="../assets/img/fsae-motion-before.webp" alt="Damper ratio before optimisation" loading="lazy"></div><figcaption>Before</figcaption></figure>
+            <figure class="fig light"><div class="frame" style="aspect-ratio:4/3"><img src="../assets/img/fsae-motion-after.webp" alt="Damper ratio after the 12th iteration, close to linear" loading="lazy"></div><figcaption>After iteration 12</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" aria-labelledby="c3">
+        <p class="label">Op 20 · Analysis</p>
+        <div>
+          <h2 id="c3" data-reveal>Sized for a 3G bump</h2>
+          <p data-reveal>A MATLAB load-transfer script, checked against <em>Race Car Vehicle Dynamics</em>, showed a 3G bump would drive the design. I ran that case in ANSYS and removed material while keeping the part's structural integrity.</p>
+          <div class="figs three" data-stagger>
+            <figure class="fig light"><div class="frame" style="aspect-ratio:2/1"><img src="../assets/img/fsae-fea-stress.webp" alt="ANSYS von Mises stress plot" loading="lazy"></div><figcaption>Von Mises stress</figcaption></figure>
+            <figure class="fig light"><div class="frame" style="aspect-ratio:2/1"><img src="../assets/img/fsae-fea-safety.webp" alt="ANSYS factor of safety plot" loading="lazy"></div><figcaption>Factor of safety</figcaption></figure>
+            <figure class="fig light"><div class="frame" style="aspect-ratio:2/1"><img src="../assets/img/fsae-fea-life.webp" alt="ANSYS fatigue life plot" loading="lazy"></div><figcaption>Fatigue life</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" aria-labelledby="c4">
+        <p class="label">Op 30 · Machine</p>
+        <div>
+          <h2 id="c4" data-reveal>Designed for the person cutting it</h2>
+          <p data-reveal>I was going to be the machinist, so manufacturability came first. The first plan was a single operation held by tabs. Programming it in Mastercam showed the tabs wouldn't hold well with our stock, so I moved to a straightforward two-operation process and added a few cosmetic fillets.</p>
+          <div class="figs two" data-stagger>
+            <figure class="fig"><div class="frame" style="aspect-ratio:4/3"><img src="../assets/img/fsae-cam-programming.webp" alt="Andrew at the Haas control loading the Mastercam program" loading="lazy"></div><figcaption>Loading the program</figcaption></figure>
+            <figure class="fig"><div class="frame" style="aspect-ratio:4/3"><img src="../assets/img/fsae-machining-mill.webp" alt="Rocker blank being cut in the vise" loading="lazy"></div><figcaption>First operation</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" aria-labelledby="c5">
+        <p class="label">Results</p>
+        <div>
+          <h2 id="c5" data-reveal>Within tolerance, on the car</h2>
+          <p data-reveal>The rockers met every tolerance requirement with an excellent surface finish and went onto the car. As team test engineer I also planned tests, ran data acquisition, and compared the car against lap simulation to recommend setup changes.</p>
+          <div class="figs two" data-stagger>
+            <figure class="fig"><div class="frame" style="aspect-ratio:1"><img src="../assets/img/fsae-rocker-machined.webp" alt="Two finished rockers on the shop bench" loading="lazy" style="object-position:50% 60%"></div><figcaption>Finished rockers</figcaption></figure>
+            <figure class="fig"><div class="frame" style="aspect-ratio:1"><img src="../assets/img/fsae-car-graduation.webp" alt="Andrew in graduation gown beside the finished car" loading="lazy"></div><figcaption>Graduation day with the car</figcaption></figure>
+          </div>
+          <p class="pending" data-reveal>Placeholder: results with numbers (mass, wheel travel achieved, test data) once confirmed.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <aside class="next">
+    <div class="wrap">
+      <a class="big" href="#"><span>Next case study</span><strong>NASA Student Launch</strong></a>
+      <a class="btn" href="index.html#contact">Get in touch <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </aside>
+</main>
+<footer class="site-foot"><div class="wrap"><span>© 2026 Andrew Estrada</span><span>Mockup 2 of 3 · Machined</span></div></footer>
+</body>
+</html>

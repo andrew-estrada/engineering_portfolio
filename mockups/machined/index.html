@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141517">
+<title>Andrew Estrada · Mechanical &amp; Manufacturing Engineer</title>
+<meta name="description" content="Mechanical and manufacturing engineer: design, FEA, CAM and CNC machining. Formula SAE, NASA Student Launch, Parker Meggitt.">
+<link rel="stylesheet" href="style.css">
+<script src="../assets/mockup.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-down" viewBox="0 0 20 20"><path d="M10 3.5v10m-4-4 4 4 4-4M4 16.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Andrew Estrada, home"><span class="full">Andrew Estrada</span><span class="short">A<span class="dot">.</span>Estrada</span></a>
+    <nav class="nav" aria-label="Main" data-nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="../../files/AndrewEstradasResumewebsite.pdf">Résumé</a>
+      <a class="btn" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="hero-img"><img src="../assets/img/fsae-rockers-pair.webp" width="1600" height="1489" alt="Two finished aluminium suspension rockers beside the machined stock they came from" fetchpriority="high"></div>
+    <div class="wrap">
+      <h1 id="hero-h">Andrew <span>Estrada</span></h1>
+      <p class="role" data-reveal style="--i:2">Mechanical &amp; manufacturing engineer · <b>I design it, then I make it</b></p>
+      <p class="lede" data-reveal style="--i:3">CAD and FEA through CAM and the CNC mill. Proven on a Formula SAE car I co-founded the team for, a NASA Student Launch rocket, and an aerospace internship at Parker Meggitt.</p>
+      <div class="actions" data-reveal style="--i:4">
+        <a class="btn" href="../../files/AndrewEstradasResumewebsite.pdf"><svg><use href="#i-down"/></svg>Download résumé</a>
+        <a class="btn btn--metal" href="mailto:andrewgestrada@gmail.com">Email me</a>
+      </div>
+    </div>
+    <p class="tag-line" data-reveal style="--i:5"><strong>Front pushrod rockers</strong>Designed, analysed &amp; machined by me</p>
+  </section>
+
+  <section class="section" id="featured" aria-labelledby="featured-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="featured-h" data-reveal>From geometry to chips</h2>
+        <p data-reveal style="--i:1">As front suspension lead on NAU's first Formula SAE car, I owned the pushrod rocker end to end, including cutting it on the mill.</p>
+      </div>
+      <div class="feature">
+        <figure class="feature-media plate" data-reveal>
+          <img src="../assets/img/fsae-machining-mill.webp" width="1600" height="1200" alt="Rocker being machined on a Haas CNC mill" loading="lazy">
+          <figcaption>Op 30 · Haas VF mill</figcaption>
+        </figure>
+        <div>
+          <ol class="ops" data-stagger>
+            <li class="op plate">
+              <div class="code">10<small>Op</small></div>
+              <h3>Geometry</h3>
+              <p>Tuned the rocker's arm lengths and angle in Lotus Shark over 12 iterations until the motion ratio ran linear.</p>
+              <p class="tools">Lotus Shark, SolidWorks</p>
+            </li>
+            <li class="op plate">
+              <div class="code">20<small>Op</small></div>
+              <h3>Analysis</h3>
+              <p>MATLAB load-transfer script, sized for a 3G bump, then lightened in ANSYS while holding safety factor and fatigue life.</p>
+              <p class="tools">MATLAB, ANSYS</p>
+              <figure><img src="../assets/img/fsae-fea-stress.webp" width="631" height="304" alt="ANSYS von Mises stress plot of the rocker" loading="lazy"></figure>
+            </li>
+            <li class="op plate">
+              <div class="code">30<small>Op</small></div>
+              <h3>Machine</h3>
+              <p>Swapped a tabbed single-op plan for a clean two-op process, programmed it in Mastercam and cut it to tolerance.</p>
+              <p class="tools">Mastercam, Haas mill &amp; lathe</p>
+            </li>
+          </ol>
+          <div class="ops-cta" data-reveal>
+            <a class="btn" href="project.html">Read the case study <svg><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="work-h" data-reveal>Selected work</h2>
+        <p data-reveal style="--i:1">Team builds, internships and the work around them. Every project opens a full case study.</p>
+      </div>
+      <div class="work">
+        <a class="job plate" href="project.html" data-reveal>
+          <div class="job-media"><img src="../assets/img/fsae-car-nose.webp" alt="" loading="lazy" style="object-position:50% 35%"></div>
+          <div class="job-body">
+            <span class="chip">Team project</span>
+            <h3>FSAE front pushrod suspension</h3>
+            <p>Designed, analysed and machined the front rockers for NAU's first car; team test engineer.</p>
+            <dl><dt>Role</dt><dd>Mechanical engineer, suspension lead</dd><dt>Tools</dt><dd>SolidWorks, ANSYS, Mastercam</dd><dt>Dates</dt><dd>2023 – 2024</dd></dl>
+            <span class="go">Case study <svg><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="job plate" href="#" data-reveal>
+          <div class="job-media"><img src="../assets/img/nasa-rocket-launch.webp" alt="" loading="lazy" style="object-position:50% 40%"></div>
+          <div class="job-body">
+            <span class="chip">Team project</span>
+            <h3>NASA Student Launch: avionics &amp; GPS</h3>
+            <p>Owned the GPS subsystem and helped integrate avionics; 100% recovery over five test flights.</p>
+            <dl><dt>Role</dt><dd>Aerospace engineer, safety officer</dd><dt>Tools</dt><dd>OpenRocket, Featherweight GPS, Raven</dd><dt>Dates</dt><dd>2022 – 2023</dd></dl>
+            <span class="go">Case study <svg><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="job plate" href="#" data-reveal>
+          <div class="job-media"><img src="../assets/img/stock-pressure-gauges.webp" alt="" loading="lazy"><span class="stock">Representative image</span></div>
+          <div class="job-body">
+            <span class="chip">Internship · aerospace</span>
+            <h3>Parker Meggitt: gauge test fixture</h3>
+            <p>Designed a fixture to cycle multiple pressure gauges at once, with a safety shield for operators.</p>
+            <dl><dt>Role</dt><dd>Manufacturing engineering intern</dd><dt>Tools</dt><dd>SolidWorks, Lean, RCA</dd><dt>Dates</dt><dd>2023</dd></dl>
+            <span class="go">Case study <svg><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <div class="work-more">
+          <a class="job plate" href="#" data-reveal>
+            <div class="job-media" style="background:#fff"><img src="../assets/img/accuglass-flange.webp" alt="" loading="lazy" style="object-fit:contain;padding:1.5rem"></div>
+            <div class="job-body">
+              <span class="chip">Internship</span>
+              <h3>Accu-Glass: precision vacuum parts</h3>
+              <p>Ran Haas mills and lathes on UHV components; drew parts and inspected to tolerance.</p>
+              <span class="go">Case study <svg><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="job plate" href="#" data-reveal style="--i:1">
+            <div class="job-media blank">Photo to come</div>
+            <div class="job-body">
+              <span class="chip chip--plain">Leadership</span>
+              <h3>Eagle Scout: Haskell Canyon</h3>
+              <p>Designed a kiosk, benches and signage in CAD, raised the funds, led 50+ volunteers.</p>
+              <span class="go">Case study <svg><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="job plate" href="#" data-reveal>
+            <div class="job-media blank">Photo to come</div>
+            <div class="job-body">
+              <span class="chip chip--plain">Additional</span>
+              <h3>NAU web, SEO &amp; Python tools</h3>
+              <p>Website development, SEO analysis and Python tooling on REST APIs.</p>
+              <span class="go">Case study <svg><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="exp-h" data-reveal>Experience</h2>
+        <p data-reveal style="--i:1">On the machines, in the drawings, and with the people building the parts.</p>
+      </div>
+      <p class="rail-label">Engineering</p>
+      <ol class="rail" data-stagger>
+        <li class="plate"><time>Apr 2023 – May 2024</time><div class="org">Formula SAE, NAU<small>Mechanical engineer · co-founder</small></div><p>Front pushrod suspension lead and team test engineer: test plans, DAQ, setup changes against lap simulation.</p></li>
+        <li class="plate"><time>Jul – Aug 2023</time><div class="org">Parker Meggitt<small>Manufacturing engineering intern · Simi Valley, CA</small></div><p>Fixtures for process safety and ergonomics, root-cause analysis, clearer work instructions.</p></li>
+        <li class="plate"><time>Sep 2022 – Apr 2023</time><div class="org">NASA Student Launch<small>Aerospace engineer · NAU</small></div><p>GPS subsystem, avionics integration, OpenRocket simulation, recovery tuning, safety officer.</p></li>
+        <li class="plate"><time>May – Aug 2022</time><div class="org">Accu-Glass Products<small>Engineering intern · Valencia, CA</small></div><p>Haas 3-axis mills and 2/4-axis lathes, SolidWorks drawings, UHV part inspection.</p></li>
+        <li class="plate"><time>Jul 2018 – Dec 2019</time><div class="org">Eagle Scout project<small>Project engineer · Santa Clarita, CA</small></div><p>Kiosk, benches and trail signage designed in CAD; funded and built with 50+ volunteers.</p></li>
+      </ol>
+      <p class="rail-label">Additional</p>
+      <ol class="rail">
+        <li class="plate" data-reveal><time>Nov 2023 – present</time><div class="org">NAU Enrollment &amp; Marketing<small>Digital media coordinator (intern) · remote</small></div><p>Website development, SEO analysis, Python tools on REST APIs, LLM fine-tuning.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="skills-h" data-reveal>Toolbox</h2>
+        <p data-reveal style="--i:1">Design it, prove it, make it.</p>
+      </div>
+      <div class="skills" data-stagger>
+        <div class="plate"><h3>Design &amp; CAD</h3><ul><li>SolidWorks</li><li>Fusion 360</li><li>Inventor</li><li>GD&amp;T</li><li>DFM</li></ul></div>
+        <div class="plate"><h3>Analysis &amp; test</h3><ul><li>ANSYS</li><li>MATLAB</li><li>Lotus Shark</li><li>OpenRocket</li><li>DAQ</li><li>FMEA</li></ul></div>
+        <div class="plate"><h3>Manufacturing</h3><ul><li>Haas 3-axis mill</li><li>Haas 2/4-axis lathe</li><li>Mastercam</li><li>FDM printing</li><li>Lean / 6S</li><li>WI / SOPs</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-h">
+    <div class="wrap about">
+      <figure class="plate" data-reveal><img src="../assets/img/portrait.webp" width="1063" height="1600" alt="Portrait of Andrew Estrada" loading="lazy"></figure>
+      <div>
+        <h2 id="about-h" data-reveal>About me</h2>
+        <p data-reveal style="--i:1">I grew up taking things apart to see how they worked. At Northern Arizona University that turned into helping start a Formula SAE team from nothing, flying high-power rockets, and spending summers on shop floors.</p>
+        <p data-reveal style="--i:2">Off the clock: mountain biking, rocketry, sound systems, cars and backpacking.</p>
+        <p data-reveal style="--i:3"><a class="textlink" href="#">More about me</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h" data-reveal>Hiring for design or manufacturing?</h2>
+    <p data-reveal style="--i:1">I'm looking for a full-time engineering role. Email is the fastest way to reach me.</p>
+    <div class="lines" data-stagger>
+      <a class="plate" href="mailto:andrewgestrada@gmail.com"><span>Email</span><strong>andrewgestrada@gmail.com</strong></a>
+      <a class="plate" href="https://www.linkedin.com/in/andrew-estrada2024/"><span>LinkedIn</span><strong>in/andrew-estrada2024</strong></a>
+      <a class="plate" href="../../files/AndrewEstradasResumewebsite.pdf"><span>Résumé</span><strong>Download PDF</strong></a>
+    </div>
+  </div>
+</section>
+<footer class="site-foot"><div class="wrap"><span>© 2026 Andrew Estrada</span><span>Mockup 2 of 3 · Machined</span></div></footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Information architecture
 
-Status: **draft for Andrew's review (Gate 1)**. Once approved, this file is the source of truth for page structure. Change it here first, then in templates.
+Status: **approved by Andrew at Gate 1 (2026-12-07)**. Once approved, this file is the source of truth for page structure. Change it here first, then in templates.
 
 ## 1. Audience and thesis
 
@@ -46,8 +46,8 @@ Four labels stay visible on phones (no hamburger menu). Footer repeats nav + ema
 ### Home, section order (heading-only read must tell the story)
 1. **Hero:** name; "Mechanical & Manufacturing Engineer"; thesis line; buttons *Download résumé* and *Get in touch*; portrait.
 2. **Featured: FSAE front pushrod suspension.** "Designed, simulated and machined." Three-step strip: CAD/geometry → ANSYS → machined rocker. CTA *Read the case study*.
-3. **Selected work:** 4 cards (FSAE, NASA Student Launch, Parker Meggitt, Accu-Glass). Each: photo, type tag, title, one-line role, 3 tool tags.
-4. **Experience:** timeline, newest first (dates from résumé).
+3. **Selected work:** 6 cards, engineering first (FSAE, NASA Student Launch, Parker Meggitt, Accu-Glass), then NAU web & SEO and Eagle Scout. Each: photo, type tag, title, one-line role, 3 tool tags.
+4. **Experience:** timeline, newest first (dates from résumé), split like the résumé into *Engineering experience* and *Additional experience*.
 5. **Skills:** Design & CAD · Analysis & test · Manufacturing.
 6. **About (short):** two sentences + link to About.
 7. **Contact:** email, LinkedIn, résumé PDF.
@@ -69,12 +69,14 @@ Sections with no real content are omitted, never padded.
 
 | Slug | Title | Type | Role | Dates | Tools | Best images |
 |---|---|---|---|---|---|---|
-| `fsae-front-suspension` | FSAE front pushrod suspension | Team project | Front suspension lead, test engineer, co-founder | Apr 2023 – May 2024 | SolidWorks, Lotus Shark, MATLAB, ANSYS, Mastercam, Haas CNC | `IMG_9897.jpg`, `IMG_9723.jpg`, `image1-3.png` (FEA), `image4-5.png` (motion ratio), `image6.png`, `IMG_5715/5716/5824` (machining), `car.jpg`, `IMG_1144.jpg` |
-| `nasa-student-launch` | NASA Student Launch: avionics & GPS | Team project | GPS subsystem, avionics integration, safety officer | Sept 2022 – Apr 2023 | OpenRocket, Featherweight GPS/Raven | `IMG_6985.JPG`, `IMG_7074.JPG`, `IMG_7024/7044/7057`, `IMG_6955.JPG`, `Image11/12.png` (avionics bay CAD) |
-| `parker-meggitt` | Parker Meggitt: pressure-gauge test fixture | Internship | Manufacturing engineering intern | July – Aug 2023 | SolidWorks, Lean, RCA | **Gap:** only stock photos today |
+| `fsae-front-suspension` | FSAE front pushrod suspension | Team project | Mechanical engineer: front suspension lead, test engineer, co-founder | Apr 2023 – May 2024 | SolidWorks, Lotus Shark, MATLAB, ANSYS, Mastercam, Haas CNC | `IMG_9897.jpg`, `IMG_9723.jpg`, `image1-3.png` (FEA), `image4-5.png` (motion ratio), `image6.png`, `IMG_5715/5716/5824` (machining), `car.jpg`, `IMG_1144.jpg` |
+| `nasa-student-launch` | NASA Student Launch: avionics & GPS | Team project | Aerospace engineer: GPS subsystem, avionics integration, safety officer | Sept 2022 – Apr 2023 | OpenRocket, Featherweight GPS/Raven | `IMG_6985.JPG`, `IMG_7074.JPG`, `IMG_7024/7044/7057`, `IMG_6955.JPG`, `Image11/12.png` (avionics bay CAD) |
+| `parker-meggitt` | Parker Meggitt: pressure-gauge test fixture | Internship | Manufacturing engineering intern (aerospace) | July – Aug 2023 | SolidWorks, Lean, RCA | **Gap:** only stock photos today |
 | `accu-glass` | Accu-Glass: precision vacuum components | Internship | Engineering intern | May – Aug 2022 | Haas CNC, SolidWorks, metrology | `accuglass2.jpg` (product); **gap:** no shop photos |
+| `nau-web-seo` | NAU web, SEO & Python tooling | Additional experience | Digital Media Coordinator (intern), Strategic Enrollment & Marketing | Nov 2023 – present | Python, REST APIs, SEO, LLM fine-tuning | none (stock illustrations only) |
+| `eagle-scout-haskell-canyon` | Eagle Scout: Haskell Canyon Open Space | Leadership | Project engineer | Jul 2018 – Dec 2019 | CAD, fundraising, 50+ volunteers | none yet |
 
-Images to drop or label as stock: `Products_*.jpg`, `Understanding-Pressure-Gauges.jpeg`, `1.1-Precision-in-Motion*.jpeg`, `city*.jpg`, `d4caef…jpg`, vector illustrations, social icons (replaced with inline SVG), employer logos (shown only as plain text names).
+**Decision (Gate 1):** stock images stay where no real photo exists, captioned *Representative image, not my work*. Stock images: `Products_*.jpg`, `Understanding-Pressure-Gauges.jpeg`, `1.1-Precision-in-Motion*.jpeg`, `city*.jpg`, `d4caef…jpg`, vector illustrations, social icons (replaced with inline SVG), employer logos (shown only as plain text names).
 
 ## 6. URL migration (GitHub Pages: meta-refresh stub + canonical)
 
@@ -90,10 +92,16 @@ Images to drop or label as stock: `Products_*.jpg`, `Understanding-Pressure-Gaug
 | `/Engineering-Projects/AccuGlass.html` | `/work/accu-glass/` |
 | `/files/AndrewEstradasResumewebsite.pdf` | unchanged (linked externally) |
 
-## 7. Open questions for Andrew (Gate 1)
+## 7. Gate 1 decisions (2026-12-07)
 
-1. Measurable outcomes we can state truthfully (e.g. rocker weight, wheel travel achieved, competition result, fixture throughput, launch altitude reached)?
-2. Photos of the Parker Meggitt fixture or Accu-Glass parts you're allowed to show? (If not, those cards use a clean text/diagram treatment, not stock photos.)
-3. Include the NAU digital-marketing role (web, SEO, Python) and Eagle Scout project? Proposed: both in Experience on Résumé/Home timeline, no case study.
-4. Location and relocation preference to show (e.g. "Based in Southern California, open to relocation")?
-5. How is andrewgestrada.com hosted today (GitHub Pages, Nicepage hosting, other)?
+- Structure, nav and home order: approved as written.
+- Parker Meggitt / Accu-Glass: keep stock images, labelled as representative.
+- NAU web & SEO role and Eagle Scout project: get their own case studies.
+- Quantified results: none for now; outcomes stated in words only, no numbers invented.
+
+## 8. Still open
+
+- Résumé (Dec 2026 upload) lists a phone number: show it on the site and in the downloadable PDF, or email only?
+
+- Location and relocation preference.
+- How andrewgestrada.com is hosted today.

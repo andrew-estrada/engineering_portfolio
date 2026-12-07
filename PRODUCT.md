@@ -21,7 +21,7 @@ A personal engineering portfolio whose single goal is to **land Andrew a full-ti
 
 ## Positioning
 
-Andrew designs parts **and** makes them. He takes a component from CAD, hand calculations and FEA through CAM and CNC machining himself (the FSAE rocker arm: designed, simulated in ANSYS, programmed and machined by him). He is open to **design engineering and manufacturing engineering** roles; this design-through-manufacture span is the claim to lead with.
+Andrew designs parts **and** makes them, and supports production builds (CNC, fixturing, process documentation) with aerospace internship experience. He takes a component from CAD, hand calculations and FEA through CAM and CNC machining himself (the FSAE rocker arm: designed, simulated in ANSYS, programmed and machined by him). He is open to **design engineering and manufacturing engineering** roles; this design-through-manufacture span is the claim to lead with.
 
 ## Operating Context
 
@@ -34,7 +34,8 @@ Andrew designs parts **and** makes them. He takes a component from CAD, hand cal
 - Pages: Home, Work index, case studies (one per project), Résumé (HTML + PDF), About. Structure is defined in `docs/information-architecture.md`.
 - Visitor analytics with **Google Analytics 4** (Andrew's choice). Production builds only; needs his Measurement ID (open).
 - Hosting: GitHub Pages from this repo. Old Nicepage URLs must redirect to the new ones.
-- Known from the résumé PDF: domain andrewgestrada.com, LinkedIn linkedin.com/in/andrew-estrada2024, B.S. Mechanical Engineering, Northern Arizona University (Aug 2020 – May 2024), role dates (see `docs/information-architecture.md`).
+- Current résumé: Andrew's December 2026 upload (one page; not yet in the repo because it includes his phone number). Its headline summary: *Mechanical/Manufacturing Engineer supporting production builds through CNC machining, fixturing, and process documentation. Aerospace internship experience and end-to-end Formula SAE hardware development (design, FEA, CNC, testing).* Older PDF in `files/`.
+- Known from the résumé: domain andrewgestrada.com, LinkedIn linkedin.com/in/andrew-estrada2024, B.S. Mechanical Engineering, Northern Arizona University (Aug 2020 – May 2024), role dates (see `docs/information-architecture.md`).
 - Open decisions: how andrewgestrada.com is hosted today, location/relocation preference, measurable outcomes per project, whether the NAU digital-marketing role and Eagle Scout project appear on the site.
 
 ## Brand Commitments
