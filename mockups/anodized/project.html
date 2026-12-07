@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FSAE front pushrod suspension · Andrew Estrada</title>
+<meta name="description" content="Case study: designing, simulating and machining the front pushrod suspension rocker for NAU's first Formula SAE car.">
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('ae-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+<script src="../assets/mockup.js" defer></script>
+<script src="anodized.js" defer></script>
+</head>
+<body class="c-red">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></symbol>
+  <symbol id="i-theme" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.8a7.2 7.2 0 0 1 0 14.4z" fill="currentColor"/></symbol>
+</svg>
+
+<div class="sheet">
+  <div class="zones" aria-hidden="true">
+    <div class="top"><span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span></div>
+    <div class="bot"><span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span></div>
+    <div class="lft"><span>F</span><span>E</span><span>D</span><span>C</span><span>B</span><span>A</span></div>
+    <div class="rgt"><span>F</span><span>E</span><span>D</span><span>C</span><span>B</span><span>A</span></div>
+  </div>
+  <div class="sheet-inner">
+    <header class="site-head">
+      <div class="row">
+        <a class="brand" href="index.html">Andrew Estrada <span class="mono">ME · MFG</span></a>
+        <nav class="nav" aria-label="Main">
+          <a href="index.html#work" aria-current="page">Work</a>
+          <a href="index.html#about">About</a>
+          <a href="../../files/AndrewEstradasResumewebsite.pdf">Résumé</a>
+          <a class="cta" href="index.html#contact">Contact</a>
+          <button class="theme" type="button" data-theme-toggle aria-pressed="false" aria-label="Blueprint mode" title="Switch between drawing sheet and blueprint"><svg aria-hidden="true"><use href="#i-theme"/></svg></button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="cs-top">
+        <div class="copy">
+          <p class="crumbs"><a href="index.html#work">Work</a> / Sheet 01 / Formula SAE / finish: red</p>
+          <h1 data-reveal>Front pushrod suspension for NAU's first Formula SAE car</h1>
+          <p class="lede" data-reveal style="--i:1">I led the front suspension on a team I helped found, and took the pushrod rocker from geometry to a finished part I machined myself.</p>
+        </div>
+        <table class="title-block">
+          <tr><td colspan="2"><small>Role</small><strong>Front suspension lead, test engineer</strong></td></tr>
+          <tr><td><small>Team</small>NAU Formula SAE (co-founder)</td><td><small>Dates</small>Apr 2023 – May 2024</td></tr>
+          <tr><td colspan="2"><small>Tools</small>SolidWorks, Lotus Shark, MATLAB, ANSYS, Mastercam</td></tr>
+          <tr><td colspan="2"><small>Outcome</small><strong>Met all tolerances; fitted to the car</strong></td></tr>
+        </table>
+      </header>
+
+      <figure class="cs-figure">
+        <img src="../assets/img/fsae-pushrod-drawing.webp" width="1600" height="1035" alt="Andrew's SolidWorks assembly drawing of the front pushrod, with balloons, detail view and bill of materials" fetchpriority="high">
+        <figcaption>Assembly drawing, front pushrod (SUSP-FP1), by A. Estrada</figcaption>
+      </figure>
+
+      <div class="cs-body">
+        <aside class="toc">
+          <nav aria-label="On this page" data-nav>
+            <p>On this sheet</p>
+            <ol>
+              <li><a href="#problem"><span>1</span>Problem &amp; goals</a></li>
+              <li><a href="#geometry"><span>2</span>Geometry</a></li>
+              <li><a href="#analysis"><span>3</span>Analysis</a></li>
+              <li><a href="#manufacturing"><span>4</span>Manufacturing</a></li>
+              <li><a href="#results"><span>5</span>Results</a></li>
+            </ol>
+          </nav>
+        </aside>
+
+        <div class="chapters">
+          <section id="problem">
+            <h2 data-reveal><b>1</b>Problem &amp; goals</h2>
+            <p data-reveal>Formula SAE is a student competition to design, build, test and race a small open-wheel car. As a sophomore I co-founded NAU's team so we could build one for our senior capstone. I owned the front suspension and was tasked with a cost-effective, innovative pushrod design.</p>
+            <ol class="reqs" data-stagger>
+              <li><span>R1</span><div>Easy to manufacture</div></li>
+              <li><span>R2</span><div>Linear motion ratio</div></li>
+              <li><span>R3</span><div>At least 50 mm of wheel travel (rule V.3.1.1)</div></li>
+              <li><span>R4</span><div>Lightweight</div></li>
+            </ol>
+          </section>
+
+          <section id="geometry">
+            <h2 data-reveal><b>2</b>Geometry: making the motion ratio linear</h2>
+            <p data-reveal>A linear motion ratio gives a first car a predictable response and an easy-to-tune damper, so the rocker's arm lengths and the angle between them carry the design. I iterated in Lotus Suspension Shark until the ratio ran linear.</p>
+            <div class="figs three" data-stagger>
+              <figure class="fig"><img src="../assets/img/fsae-rocker-geometry.webp" alt="Rocker simplified as a triangle with arm lengths L1, L2 and angle theta" loading="lazy" style="aspect-ratio:4/3"><figcaption><b>FIG 2.1</b>L1, L2, θ</figcaption></figure>
+              <figure class="fig"><img src="../assets/img/fsae-motion-before.webp" alt="Damper ratio before optimisation" loading="lazy" style="aspect-ratio:4/3"><figcaption><b>FIG 2.2</b>Before</figcaption></figure>
+              <figure class="fig"><img src="../assets/img/fsae-motion-after.webp" alt="Damper ratio after the 12th iteration" loading="lazy" style="aspect-ratio:4/3"><figcaption><b>FIG 2.3</b>Iteration 12</figcaption></figure>
+            </div>
+          </section>
+
+          <section id="analysis">
+            <h2 data-reveal><b>3</b>Analysis: sized for a 3G bump</h2>
+            <p data-reveal>A MATLAB load-transfer script, checked against <em>Race Car Vehicle Dynamics</em>, showed a 3G bump would drive the design. I ran that case in ANSYS and removed excess material while keeping the part's structural integrity.</p>
+            <div class="figs three" data-stagger>
+              <figure class="fig"><img src="../assets/img/fsae-fea-stress.webp" alt="ANSYS von Mises stress plot" loading="lazy" style="aspect-ratio:2/1"><figcaption><b>FIG 3.1</b>Von Mises</figcaption></figure>
+              <figure class="fig"><img src="../assets/img/fsae-fea-safety.webp" alt="ANSYS factor of safety plot" loading="lazy" style="aspect-ratio:2/1"><figcaption><b>FIG 3.2</b>Safety factor</figcaption></figure>
+              <figure class="fig"><img src="../assets/img/fsae-fea-life.webp" alt="ANSYS fatigue life plot" loading="lazy" style="aspect-ratio:2/1"><figcaption><b>FIG 3.3</b>Fatigue life</figcaption></figure>
+            </div>
+          </section>
+
+          <section id="manufacturing">
+            <h2 data-reveal><b>4</b>Manufacturing: designed for the person cutting it</h2>
+            <p data-reveal>I was going to be the machinist, so manufacturability came first. The first plan was a single operation held by tabs, with no soft jaws. Programming it in Mastercam showed the tabs wouldn't hold well with our stock, so I moved to a straightforward two-operation process and added a few cosmetic fillets.</p>
+            <figure class="tp-fig cs-tp" data-toolpath>
+                <svg viewBox="30 14 440 372" aria-hidden="true">
+                  <rect class="stock" x="44" y="26" width="414" height="352"/>
+                  <path class="outline" d="M123.6 321.8 Q253.3 283.9 387.6 297.8 A40 40 0 0 0 411.9 229.4 Q308.8 165 241.9 63.4 A40 40 0 0 0 178.1 74.3 Q154.5 180.8 84.1 264.3 A40 40 0 0 0 123.6 321.8 Z"/>
+                  <path class="outline" d="M184.5 258.1 Q246.6 252.5 308.6 246.9 A14 14 0 0 0 317.1 222.9 Q277.2 183.9 237.2 144.9 A14 14 0 0 0 214.9 148.7 Q192.8 193.3 170.7 238 A14 14 0 0 0 184.5 258.1 Z"/>
+                  <circle class="outline" cx="120" cy="282" r="15"/><circle class="outline" cx="384" cy="258" r="15"/><circle class="outline" cx="214" cy="92" r="15"/>
+                  <path class="ghost" d="M90.7 359.8 L124.7 333.8 Q254.7 299.9 388.7 309.8 A52 52 0 0 0 420.3 220.8 Q320 153.5 250.3 54.8 A52 52 0 0 0 167.4 68.9 Q140.1 173.7 73.4 258.9 A52 52 0 0 0 124.7 333.8 Z"/>
+                  <path class="ghost" d="M188.7 249.3 Q245.5 244.1 302.3 239 A8 8 0 0 0 307.1 225.3 Q270.6 189.6 234 153.9 A8 8 0 0 0 221.3 156.1 Q201.1 196.9 180.8 237.8 A8 8 0 0 0 188.7 249.3  L204.1 238 Q243.7 234.4 283.3 230.8 A6 6 0 0 0 286.9 220.6 Q261.4 195.7 235.9 170.8 A6 6 0 0 0 226.4 172.4 Q212.3 200.9 198.2 229.4 A6 6 0 0 0 204.1 238  L220.6 226.1 Q241.7 224.1 262.8 222.2 A4 4 0 0 0 265.3 215.4 Q251.7 202.1 238.1 188.8 A4 4 0 0 0 231.7 189.9 Q224.2 205.1 216.7 220.3 A4 4 0 0 0 220.6 226.1"/>
+                  <path class="tp" d="M90.7 359.8 L124.7 333.8 Q254.7 299.9 388.7 309.8 A52 52 0 0 0 420.3 220.8 Q320 153.5 250.3 54.8 A52 52 0 0 0 167.4 68.9 Q140.1 173.7 73.4 258.9 A52 52 0 0 0 124.7 333.8 Z"/>
+                  <path class="tp pk" d="M188.7 249.3 Q245.5 244.1 302.3 239 A8 8 0 0 0 307.1 225.3 Q270.6 189.6 234 153.9 A8 8 0 0 0 221.3 156.1 Q201.1 196.9 180.8 237.8 A8 8 0 0 0 188.7 249.3  L204.1 238 Q243.7 234.4 283.3 230.8 A6 6 0 0 0 286.9 220.6 Q261.4 195.7 235.9 170.8 A6 6 0 0 0 226.4 172.4 Q212.3 200.9 198.2 229.4 A6 6 0 0 0 204.1 238  L220.6 226.1 Q241.7 224.1 262.8 222.2 A4 4 0 0 0 265.3 215.4 Q251.7 202.1 238.1 188.8 A4 4 0 0 0 231.7 189.9 Q224.2 205.1 216.7 220.3 A4 4 0 0 0 220.6 226.1"/>
+                  <g class="tool" transform="translate(90.7 359.8)"><circle r="10"/><path d="M-16 0h32M0-16v32"/></g>
+                </svg>
+                <figcaption><span>Illustration: a contour pass, then the pocket, around the rocker profile</span><span data-phase>Contour pass</span></figcaption>
+              </figure>
+            <div class="figs two" data-stagger>
+              <figure class="fig photo"><img src="../assets/img/fsae-cam-programming.webp" alt="Andrew at the Haas control loading the Mastercam program" loading="lazy" style="aspect-ratio:4/3"><figcaption><b>FIG 4.1</b>Loading the program</figcaption></figure>
+              <figure class="fig photo"><img src="../assets/img/fsae-machining-mill.webp" alt="Rocker blank being cut in the vise" loading="lazy" style="aspect-ratio:4/3"><figcaption><b>FIG 4.2</b>Op 1 on the mill</figcaption></figure>
+            </div>
+          </section>
+
+          <section id="results">
+            <h2 data-reveal><b>5</b>Results</h2>
+            <p data-reveal>The rockers met every tolerance requirement with an excellent surface finish and went onto the car. As team test engineer I also planned tests, ran data acquisition, and compared the car against lap simulation to recommend setup changes.</p>
+            <div class="figs two" data-stagger>
+              <figure class="fig photo"><img src="../assets/img/fsae-rockers-pair.webp" alt="Finished rockers beside the leftover stock" loading="lazy" style="aspect-ratio:1"><figcaption><b>FIG 5.1</b>Finished parts</figcaption></figure>
+              <figure class="fig photo"><img src="../assets/img/fsae-car-nose.webp" alt="Rockers installed on the front of the car" loading="lazy" style="aspect-ratio:1"><figcaption><b>FIG 5.2</b>Installed</figcaption></figure>
+            </div>
+            <p class="redline" data-reveal>Redline: add measured results (mass, wheel travel achieved, test data) once confirmed.</p>
+          </section>
+        </div>
+      </div>
+
+      <div class="next">
+        <a class="big c-blue" href="#"><small>Next sheet · 02</small><strong>NASA Student Launch: avionics &amp; GPS</strong></a>
+        <a class="btn" href="index.html#contact">Get in touch <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </main>
+    <footer class="sheet-foot"><span>© 2026 Andrew Estrada</span><span>Mockup 4 of 4: Anodized, sheet 01</span></footer>
+  </div>
+</div>
+</body>
+</html>

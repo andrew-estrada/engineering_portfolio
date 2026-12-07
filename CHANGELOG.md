@@ -5,9 +5,11 @@ All notable changes to this site are recorded here. Format: [Keep a Changelog](h
 ## [Unreleased]
 
 ### Changed
+- `mockups/assets/mockup.js`: the page-load animation now waits two frames so its transitions actually run.
 - `PRODUCT.md` and `docs/information-architecture.md`: Gate 1 approved; facts updated from the current résumé (dates, NAU Digital Media Coordinator role, Eagle Scout project); NAU web and Eagle Scout get their own case-study pages.
 
 ### Added
+- `mockups/anodized/`: fourth direction, **Anodized**: the Drawing sheet with one anodize color per project, a blueprint dark mode with a header switch, a self-drawing rocker illustration, a scroll-driven toolpath, project line drawings and tool icons. Comparison page updated to four options.
 - `mockups/`: three static design directions for review (Gate 2), each with a home page and the FSAE case study: **Catalog** (clean, light), **Machined** (dark, anodized), **Drawing** (engineering drawing sheet). Shared scroll-reveal script that switches off under reduced motion; fonts self-hosted; photos converted to WebP. Stock photos are labelled; no metrics invented. Not deployed.
 - `CLAUDE.md`: working rules for AI coding agents (no co-author lines in commits, repo map, workflow).
 - `PRODUCT.md`: audience, purpose, positioning and evidence for the portfolio.

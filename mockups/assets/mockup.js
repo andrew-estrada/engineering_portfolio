@@ -31,8 +31,8 @@
     items.forEach((el) => io.observe(el));
   }
 
-  // Page-load moment
-  requestAnimationFrame(() => root.classList.add('is-loaded'));
+  // Page-load moment: wait two frames so the starting state is painted and the transitions run
+  requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('is-loaded')));
 
   // Condense the header after the first scroll
   const onScroll = () => root.classList.toggle('is-scrolled', window.scrollY > 24);

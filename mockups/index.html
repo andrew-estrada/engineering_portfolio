@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio redesign · three directions</title>
+<title>Portfolio redesign · four directions</title>
 <style>
   @font-face { font-family: "Archivo"; src: url("assets/fonts/archivo-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
   :root { --ink: #16181a; --ink-2: #555b61; --rule: #d9dcdf; color-scheme: light; }
@@ -12,22 +12,24 @@
   main { width: min(100% - 2.5rem, 1180px); margin: 0 auto; padding: clamp(2rem, 6vw, 4.5rem) 0 4rem; }
   h1 { font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.02; letter-spacing: -.035em; margin: 0 0 1rem; font-weight: 650; }
   .intro { color: var(--ink-2); max-width: 44rem; margin: 0 0 2.5rem; font-size: 1.0625rem; }
-  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
   .opt { background: #fff; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; transition: transform .3s cubic-bezier(.16,1,.3,1), box-shadow .3s; }
   .opt:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -22px rgb(0 0 0 / .35); }
-  .swatch { height: 9rem; display: grid; place-items: center; font-size: 1.6rem; letter-spacing: -.02em; font-weight: 700; }
+  .swatch { height: 9rem; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; letter-spacing: -.02em; font-weight: 700; }
   .s1 { background: #fff; color: #121212; border-bottom: 1px solid var(--rule); }
   .s1 span { color: #0f6b3e; }
   .s2 { background: #141517; color: #e9eaeb; font-family: system-ui; text-transform: uppercase; letter-spacing: .04em; }
   .s2 span { color: #e2483d; }
-  .s3 { background: #fdfdfc linear-gradient(rgb(22 24 26 / .06) 1px, transparent 1px) 0 0 / 18px 18px, #fdfdfc linear-gradient(90deg, rgb(22 24 26 / .06) 1px, transparent 1px) 0 0 / 18px 18px; color: #16181a; border-bottom: 1px solid #16181a; }
+  .s3 { background: linear-gradient(rgb(22 24 26 / .06) 1px, transparent 1px) 0 0 / 18px 18px, linear-gradient(90deg, rgb(22 24 26 / .06) 1px, transparent 1px) 0 0 / 18px 18px, #fdfdfc; color: #16181a; border-bottom: 1px solid #16181a; }
   .s3 span { color: #c8231f; }
+  .s4 { background: linear-gradient(rgb(200 220 255 / .1) 1px, transparent 1px) 0 0 / 18px 18px, linear-gradient(90deg, rgb(200 220 255 / .1) 1px, transparent 1px) 0 0 / 18px 18px, #0f2d5c; gap: .5rem; }
+  .s4 i { width: 1.4rem; height: 3.2rem; display: block; }
   .body { padding: 1.25rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .6rem; flex: 1; }
   h2 { margin: 0; font-size: 1.35rem; letter-spacing: -.02em; font-weight: 650; }
   p { margin: 0; color: var(--ink-2); font-size: .975rem; }
   .why { font-size: .9rem; }
   .links { display: flex; gap: .6rem; margin-top: auto; padding-top: .8rem; flex-wrap: wrap; }
-  .links a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .6rem 1rem; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: .9375rem; border: 1px solid var(--ink); }
+  .links a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .6rem 1rem; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: .9375rem; border: 1px solid var(--ink); color: var(--ink); }
   .links a:first-child { background: var(--ink); color: #fff; }
   .links a:hover { background: #0f6b3e; border-color: #0f6b3e; color: #fff; }
   .notes { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: .9375rem; max-width: 52rem; }
@@ -39,7 +41,7 @@
 </head>
 <body>
 <main>
-  <h1>Three directions for your portfolio</h1>
+  <h1>Four directions for your portfolio</h1>
   <p class="intro">Same structure and content in each; only the look changes. Open the home page and the FSAE case study for each, on your phone and on a computer, then tell me which one to build (or what to mix).</p>
   <div class="grid">
     <article class="opt">
@@ -69,10 +71,20 @@
         <div class="links"><a href="drawing/index.html">Home page</a><a href="drawing/project.html">Case study</a></div>
       </div>
     </article>
+    <article class="opt">
+      <div class="swatch s4" aria-hidden="true"><i style="background:#d7263d"></i><i style="background:#2e5bff"></i><i style="background:#7b3fe4"></i><i style="background:#e8a317"></i><i style="background:#0fa3a3"></i><i style="background:#3e9b4f"></i></div>
+      <div class="body">
+        <h2>4 · Anodized</h2>
+        <p>The Drawing sheet with color: each project has its own anodize color, a rocker that draws itself and fills in red, a toolpath that cuts as you scroll, line drawings of every project, and tool icons.</p>
+        <p class="why">Most colorful and lively. Follows your phone's light or dark setting (dark is a blueprint); the half-circle button in the header switches it.</p>
+        <div class="links"><a href="anodized/index.html">Home page</a><a href="anodized/project.html">Case study</a></div>
+      </div>
+    </article>
   </div>
   <ul class="notes">
     <li>Only the FSAE case study is built; other project links are placeholders in the mockups.</li>
-    <li>Parker Meggitt uses a labelled stock photo; NAU web and Eagle Scout show "Photo to come" until you send pictures.</li>
+    <li>Parker Meggitt uses a labelled stock photo; NAU web and Eagle Scout show "Photo to come" until you send pictures. In Anodized, projects without photos get line drawings instead.</li>
+    <li>The rocker drawing and toolpath in Anodized are illustrations made for the site, labelled as such; they are not your CAD or Mastercam files.</li>
     <li>No numbers were invented. Spots for measured results are marked.</li>
     <li>Animations: gentle fade-ins as you scroll, a reveal on the first image or heading, hover lifts on cards. They switch off if your device has "reduce motion" on.</li>
   </ul>
